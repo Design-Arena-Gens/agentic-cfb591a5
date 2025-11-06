@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-brand-light text-slate-900 antialiased;
+}
+
+a {
+  @apply text-brand-accent hover:text-sky-500 transition-colors;
+}
